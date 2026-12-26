@@ -1,0 +1,10 @@
+[package]
+name = "simmodel"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+csv = "1.4"
+rayon = "1.12"
+uuid = { version = "1.11", features = ["v4"] }
